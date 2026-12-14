@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="es-CL" class="is-carregando">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Metalmon · Maestranza y estructuras metálicas en Coronel</title>
+    <meta name="description" content="Maestranza en Coronel, Región del Biobío. Fabricamos y montamos estructuras metálicas según sus planos. Solicite su cotización." />
+    <meta name="theme-color" content="#0b0c0e" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_CL" />
+    <meta property="og:title" content="Metalmon · Del acero en bruto a su estructura" />
+    <meta property="og:description" content="Maestranza en Coronel, Región del Biobío. Envíe sus planos y solicite su cotización." />
+    <meta property="og:url" content="https://dylazsn-web.github.io/metalmon-demo/" />
+    <meta property="og:image" content="https://dylazsn-web.github.io/metalmon-demo/img/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Metalmon: del acero en bruto a su estructura" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <!-- primer cuadro: el escenario oscuro, nunca el HTML sin estilo (global.css muestra el body cuando llega) -->
+    <style>html{--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark;scrollbar-width:none;background:#0b0c0e}html::-webkit-scrollbar{display:none}body{visibility:hidden}</style>
+    <link rel="preload" href="./fonts/GeneralSans-Variable.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/GeneralSans-VariableItalic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./img/pedra-bruta.webp" as="fetch" crossorigin />
+    <link rel="preload" href="./img/pedra-cromo.webp" as="fetch" crossorigin />
+    <script type="module" crossorigin src="./assets/index-DFURmWaN.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D0lj_SS9.css">
+  </head>
+  <body>
+    <!-- la pieza: un canvas fijo desde el hero hasta el final del tallado (src/js/pedra.js); aquí es una viga de acero -->
+    <canvas class="pedra" aria-hidden="true"></canvas>
+    <main>
+      <!-- 0 · hero -->
+      <section class="hero" id="hero" aria-label="Inicio">
+        <div class="pedra-caixa" aria-hidden="true"></div>
+        <div class="sonda" aria-hidden="true"></div>
+
+        <header class="nav" data-revela>
+          <a class="logo" href="#" aria-label="Metalmon, inicio">
+            <svg class="logo-marca" width="28" height="28" viewBox="0 0 30 30" aria-hidden="true">
+              <path d="M5 4.5h20v4.5h-7.6v12h7.6v4.5H5V21h7.6V9H5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+            </svg>
+            <span class="logo-nome">metalmon</span>
+          </a>
+          <nav class="nav-pilula vidro" aria-label="Principal">
+            <a href="#lapidacao">Proceso</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#nave">La nave</a>
+            <a href="#cotizar">Cotizar</a>
+          </nav>
+          <a class="nav-entrar vidro" href="tel:+56412751774">Llamar</a>
+        </header>
+
+        <div class="topo">
+          <h1 class="titulo" aria-label="Del acero en bruto a su estructura.">
+            <span class="titulo-linha titulo-italico" aria-hidden="true">Del acero en bruto</span>
+            <span class="titulo-linha titulo-reto" aria-hidden="true">a su estructura.</span>
+          </h1>
+          <p class="apoio" data-revela>Maestranza de estructuras metálicas en Coronel, Región del Biobío.</p>
+        </div>
+
+        <div class="acao">
+          <p class="acao-texto" data-revela>Complete la solicitud y le preparamos la cotización. Sus planos se adjuntan en el correo.</p>
+          <a class="cta" href="#cotizar" data-revela><span>Solicitar cotización</span></a>
+        </div>
+
+        <footer class="rodape" data-revela>
+          <p>Coronel<span class="so-desktop">, Región del Biobío</span></p>
+          <p><a href="mailto:contratos@Metalmon.cl">contratos@Metalmon.cl</a></p>
+        </footer>
+
+        <p class="contador" aria-hidden="true"><span class="contador-num">00</span><span class="contador-pct">%</span></p>
+      </section>
+
+      <!-- 1 · el tallado: el scroll pasa un hilo de luz (el corte) que deja la viga terminada -->
+      <section class="lapida" id="lapidacao" data-cena aria-labelledby="lapida-rotulo">
+        <div class="lapida-fundo" aria-hidden="true"></div>
+        <div class="lapida-palco">
+          <div class="lapida-caixa" aria-hidden="true"></div>
+          <h2 class="so-leitor" id="lapida-rotulo">Cómo trabajamos</h2>
+          <ol class="lapida-passos">
+            <li class="lapida-passo is-ativo">
+              <p class="secao-titulo"><span class="titulo-italico">Usted envía</span><span class="titulo-reto">los planos.</span></p>
+              <p class="lapida-texto">Planos, croquis o fotos de la pieza. Si no los tiene, describa el trabajo. Con eso le preparamos la cotización.</p>
+            </li>
+            <li class="lapida-passo">
+              <p class="secao-titulo"><span class="titulo-italico">En la nave,</span><span class="titulo-reto">fabricación.</span></p>
+              <p class="lapida-texto">Su pieza se fabrica en nuestra nave de Coronel.</p>
+            </li>
+            <li class="lapida-passo">
+              <p class="secao-titulo"><span class="titulo-italico">Entrega</span><span class="titulo-reto">o montaje.</span></p>
+              <p class="lapida-texto">Retiro en el taller o montaje en su obra: indíquelo en la solicitud.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 2 · servicios (la sección clara) -->
+      <section class="fin servicos" id="servicios" data-tema="claro" aria-labelledby="serv-titulo">
+        <div class="fin-grade s-conteudo">
+          <div class="fin-texto" data-revela-secao>
+            <h2 class="secao-titulo" id="serv-titulo"><span class="titulo-italico">Servicios</span><span class="titulo-reto">de maestranza.</span></h2>
+            <p class="completar">[completar: confirmar servicios y equipos]</p>
+            <dl class="fin-recursos">
+              <div>
+                <dt>Estructuras metálicas</dt>
+                <dd>Marcos, vigas, galpones y soportes fabricados según sus planos.</dd>
+              </div>
+              <div>
+                <dt>Soldadura</dt>
+                <dd>Uniones y reparaciones en estructuras y piezas de acero.</dd>
+              </div>
+              <div>
+                <dt>Corte y plegado</dt>
+                <dd>Planchas cortadas y plegadas a la medida de su pieza.</dd>
+              </div>
+              <div>
+                <dt>Mecanizado y torno</dt>
+                <dd>Ejes, bujes y piezas torneadas según plano.</dd>
+              </div>
+              <div>
+                <dt>Montaje y mantención industrial</dt>
+                <dd>Instalación y mantención de estructuras metálicas.</dd>
+              </div>
+            </dl>
+          </div>
+
+          <figure class="serv-fotos" data-revela-secao style="--ordem: 1">
+            <img src="./img/estructuras.jpg" alt="Vigas de acero en fabricación dentro de una nave" width="1200" height="800" loading="lazy" decoding="async" />
+            <img src="./img/soldadura.jpg" alt="Soldadura de una unión de acero" width="1200" height="800" loading="lazy" decoding="async" />
+            <img src="./img/plegado.jpg" alt="Plegadora doblando una plancha de acero" width="1200" height="800" loading="lazy" decoding="async" />
+            <img src="./img/torno.jpg" alt="Torno mecanizando un eje de acero" width="1200" height="800" loading="lazy" decoding="async" />
+            <figcaption>Imágenes ilustrativas.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 3 · la nave: las fotos reales -->
+      <section class="nave" id="nave" aria-labelledby="nave-titulo">
+        <h2 class="secao-titulo" id="nave-titulo" data-revela-secao><span class="titulo-italico">Nuestra nave,</span><span class="titulo-reto">en Coronel.</span></h2>
+        <div class="nave-fotos s-conteudo">
+          <figure class="nave-foto" data-revela-secao>
+            <img src="./img/nave-1.jpg" alt="Interior de la nave de Metalmon, con tornos y máquinas en línea" width="594" height="800" loading="lazy" decoding="async" />
+          </figure>
+          <figure class="nave-foto" data-revela-secao style="--ordem: 1">
+            <img src="./img/nave-2.jpg" alt="Zona de armado de la nave de Metalmon, con piso amplio y estructura de techo" width="585" height="800" loading="lazy" decoding="async" />
+          </figure>
+        </div>
+        <p class="nave-nota" data-revela-secao>Fotos reales de la planta donde trabajamos.</p>
+      </section>
+
+      <!-- 4 · cotización: el formulario arma un correo -->
+      <section class="cotiza" id="cotizar" aria-labelledby="cot-titulo">
+        <h2 class="secao-titulo" id="cot-titulo" data-revela-secao><span class="titulo-italico">Solicite</span><span class="titulo-reto">su cotización.</span></h2>
+        <p class="cotiza-intro" data-revela-secao>Al terminar se abre un correo a <a href="mailto:contratos@Metalmon.cl">contratos@Metalmon.cl</a> con su solicitud ya escrita.</p>
+
+        <form class="ficha vidro s-conteudo" id="ficha" novalidate data-revela-secao>
+          <fieldset class="ficha-grupo">
+            <legend>El trabajo</legend>
+            <div class="campo">
+              <label for="tipo">Tipo de trabajo *</label>
+              <select id="tipo" name="tipo" required>
+                <option value="">Elija una opción</option>
+                <option>Estructuras metálicas</option>
+                <option>Soldadura</option>
+                <option>Corte y plegado</option>
+                <option>Mecanizado y torno</option>
+                <option>Montaje y mantención industrial</option>
+                <option>Otro</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="plazo">Plazo deseado para el trabajo</label>
+              <select id="plazo" name="plazo">
+                <option value="">Elija una opción</option>
+                <option>Esta semana</option>
+                <option>En 1 a 4 semanas</option>
+                <option>En 1 a 3 meses</option>
+                <option>Más de 3 meses</option>
+                <option>Por definir</option>
+              </select>
+            </div>
+            <div class="campo campo-largo">
+              <label for="desc">Descripción del trabajo *</label>
+              <textarea id="desc" name="desc" rows="4" required placeholder="Qué necesita fabricar o reparar, medidas aproximadas y dónde se usará"></textarea>
+            </div>
+            <div class="campo">
+              <label for="material">Material y espesor aproximado <span class="opcional">(opcional)</span></label>
+              <input id="material" name="material" type="text" placeholder="Ej.: acero A36, plancha de 6 mm" />
+            </div>
+            <div class="campo">
+              <label for="cantidad">Cantidad</label>
+              <input id="cantidad" name="cantidad" type="text" placeholder="Ej.: 4 unidades" />
+            </div>
+            <fieldset class="campo campo-largo escolha">
+              <legend>Planos o fotos</legend>
+              <div class="escolha-linha">
+                <input type="radio" name="planos" id="pl-si" value="si" checked /><label for="pl-si">Tengo planos o fotos</label>
+                <input type="radio" name="planos" id="pl-no" value="no" /><label for="pl-no">No tengo</label>
+              </div>
+            </fieldset>
+          </fieldset>
+
+          <fieldset class="ficha-grupo">
+            <legend>Sus datos</legend>
+            <div class="campo">
+              <label for="empresa">Empresa</label>
+              <input id="empresa" name="empresa" type="text" autocomplete="organization" />
+            </div>
+            <div class="campo">
+              <label for="nombre">Nombre *</label>
+              <input id="nombre" name="nombre" type="text" autocomplete="name" required />
+            </div>
+            <div class="campo">
+              <label for="fono">Teléfono *</label>
+              <input id="fono" name="fono" type="tel" autocomplete="tel" inputmode="tel" required placeholder="+56 9 1234 5678" />
+            </div>
+            <div class="campo">
+              <label for="correo">Correo de respuesta <span class="opcional">(si es otro)</span></label>
+              <input id="correo" name="correo" type="email" autocomplete="email" placeholder="nombre@empresa.cl" />
+            </div>
+          </fieldset>
+
+          <p class="ficha-aviso" id="ficha-aviso" aria-live="polite">Los campos con * son obligatorios. Después revise el correo, adjunte sus planos o fotos y envíelo.</p>
+          <div class="ficha-acoes">
+            <button class="cta" type="submit"><span>Abrir correo con la solicitud</span></button>
+            <a class="ficha-ligar" href="tel:+56412751774">Llamar al +56 41 275 1774</a>
+          </div>
+        </form>
+      </section>
+
+      <!-- 5 · cierre y pie de página -->
+      <section class="fecho" id="contato" data-fecho aria-labelledby="fecho-titulo">
+        <div class="fecho-card s-conteudo" data-parallax>
+          <img class="fecho-pedra" src="./img/pedra-cromo.webp" alt="" width="1565" height="586" loading="lazy" decoding="async" />
+          <h2 class="secao-titulo" id="fecho-titulo"><span class="titulo-italico">Acero trabajado</span><span class="titulo-reto">en Coronel.</span></h2>
+          <a class="cta" href="tel:+56412751774"><span>Llamar al +56 41 275 1774</span></a>
+        </div>
+        <footer class="final">
+          <div class="final-dados">
+            <div>
+              <p class="final-nome">Metalmon</p>
+              <p>Maestranza Héctor Luis Monsalves Carrillo EIRL</p>
+              <p>Coronel, Región del Biobío</p>
+            </div>
+            <div>
+              <p><a href="mailto:contratos@Metalmon.cl">contratos@Metalmon.cl</a></p>
+              <p><a href="tel:+56412751774">+56 41 275 1774</a></p>
+              <p>Horario: <span class="completar-inline">[completar]</span></p>
+            </div>
+          </div>
+          <div class="final-linha">
+            <p>© <span data-ano>2026</span> Metalmon</p>
+            <p>Fotos de la nave: Metalmon. Las demás imágenes son ilustrativas. Página de muestra.</p>
+          </div>
+          <p class="final-marca" aria-hidden="true">metalmon</p>
+        </footer>
+      </section>
+    </main>
+    <div class="cursor" aria-hidden="true"></div>
+  </body>
+</html>
